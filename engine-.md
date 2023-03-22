@@ -1,6 +1,6 @@
 The engine folder is where the source for the audio backend of Meadowlark is located. The source is split into the following paths, which are each located within src:
 
-* engine
+* [[engine|engine/engine]]
 * graph
 * plugin_host
 * plugin_scanner
