@@ -8,3 +8,7 @@ Enjoy your stay!
 * [[engine|engine]]
 * [[plugin-api|plugin-api]]
 * [[src|src]]
+
+## Extras:
+* [[Wiki File template|Wiki File Template]]
+* [[Wiki Folder template|Wiki Folder Template]]
