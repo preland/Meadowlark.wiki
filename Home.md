@@ -3,8 +3,8 @@ Here you can find the [currently unofficial] documentation for the source code o
 
 Enjoy your stay!
 
-## Table of Contents
-assets
-engine
-plugin-api
-src
+## Main Paths
+* [[assets|assets]]
+* [[engine|engine]]
+* [[plugin-api|plugin-api]]
+* [[src|src]]
