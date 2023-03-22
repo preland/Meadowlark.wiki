@@ -4,4 +4,7 @@ Here you can find the [currently unofficial] documentation for the source code o
 Enjoy your stay!
 
 ## Table of Contents
-TODO
+assets
+engine
+plugin-api
+src
